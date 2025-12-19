@@ -1,0 +1,95 @@
+        .image {
+            position: relative;
+            width: auto;
+            height: 500px;
+            overflow: hidden;
+            border-radius: 10px;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .overlay-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: rgb(3, 66, 93);
+            font-size: 2.2rem;
+            font-weight: bold;
+            background-color: rgba(216, 204, 204, 0.787);
+            padding: 10px 20px;
+            border-radius: 5px;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }   
+
+        .container:hover .overlay-text {
+            opacity: 1;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .card-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 5px;
+            margin-bottom: 10px;
+            flex-wrap: wrap;
+
+        }
+
+
+        .card h2 {
+            text-align: center;
+            font-size: 2rem;
+        }
+
+        .card {
+            max-height: 400px;
+            max-width: 300px;
+            background: whitesmoke;
+            border: 2px solid #ccc;
+
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card p {
+            padding: 10px;
+            font-size: 1.1rem;
+            text-align: center;
+            font-weight: bold;
+        }
+        .card-services{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            max-width: 1200px;
+            margin: 50px auto;
+            background-color: rgb(245, 249, 250);
+        
+        }
+        .card-services h3{
+            text-align: center;
+            font-size: 2rem;
+            margin-top: 0px;
+            
+        }
